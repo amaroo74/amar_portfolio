@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f6f4f0" />
+    <meta
+      name="description"
+      content="Engineering portfolio of Amarnad M S. Explore embedded robotics, digital design and creative software projects from Kerala, India."
+    />
+    <meta
+      property="og:title"
+      content="Amarnad M S • Engineering portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Embedded systems, robotics and creative software from Kerala, India."
+    />
+    <meta property="og:image" content="social-preview.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta property="og:type" content="website" />
+    <title>Amarnad M S — Engineering Portfolio</title>
+    <link rel="icon" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="projects.css" />
+    <link rel="stylesheet" href="profile.css" />
+    <script defer src="projects.js"></script>
+    <script defer src="profile.js"></script>
+    <script defer src="site.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Amarnad M S",
+
+        "sameAs": [
+          "https://github.com/amaroo74",
+          "https://www.linkedin.com/in/amarnad-m-s"
+        ],
+        "knowsAbout": ["Embedded systems", "Digital electronics", "PCB design"]
+      }
+    </script>
+    <noscript
+      ><style>
+        @media (max-width: 800px) {
+          .top {
+            display: block;
+          }
+          .menubtn {
+            display: none;
+          }
+          .top nav {
+            position: static;
+            display: flex;
+            flex-wrap: wrap;
+            border: 0;
+            padding: 8px 0;
+          }
+          .top nav a {
+            padding-inline: 5px;
+          }
+        }
+      </style></noscript
+    >
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="intro" hidden aria-hidden="true">
+      <small>Electronics &amp; communication engineering</small
+      ><b>AMARNAD M S</b><button type="button">Skip intro</button>
+    </div>
+    <header class="top">
+      <a
+        class="brand"
+        href="#home"
+        aria-label="AM. Portfolio — Amarnad M S home"
+        ><strong>AM<span>.</span></strong
+        ><i></i>Portfolio</a
+      ><button class="menubtn" aria-expanded="false" aria-controls="nav">
+        Menu
+      </button>
+      <nav id="nav" aria-label="Main">
+        <a href="#home">Home</a><a href="#about">About</a
+        ><a href="#projects">Projects</a><a href="#skills">Skills</a
+        ><a href="#journey">Journey</a><a href="#contact">Contact</a
+        ><a class="res" href="resume.pdf" download>Résumé ↓</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section id="home" class="hero">
+        <div class="hero-inner">
+          <div class="kicker"><span></span> Engineering portfolio</div>
+          <h1>AMARNAD<br /><em>M S</em></h1>
+          <p class="lead">
+            Electronics &amp; communication engineering student exploring
+            embedded systems, robotics and digital design.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#projects">Explore my work</a
+            ><a href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <figure class="chip-art">
+          <div class="target" aria-hidden="true"></div>
+          <img
+            src="chip.svg"
+            alt="Isometric technical illustration of a microchip and its connections"
+          />
+          <figcaption>
+            Microchip study <span>/</span> Digital systems
+          </figcaption>
+        </figure>
+      </section>
+      <div class="meta">
+        <span>Kerala, India</span
+        ><span>Government Engineering College Idukki</span
+        ><span>B.Tech ECE · Class of 2027</span>
+      </div>
+      <section id="projects" aria-label="Selected projects">
+        <noscript
+          ><h2>Selected work</h2>
+          <details>
+            <summary>Tunnel exploration robot</summary>
+            <p>Embedded systems</p>
+            <p>
+              A camera-equipped rover for inspecting confined spaces. I worked
+              with a three-person team at Government Engineering College Idukki.
+              An Arduino Mega reads the sensors and drives the motors through an
+              L298N. A UART link connects it to an ESP32-CAM, which streams
+              video and serves the web controls.
+            </p>
+            <a href="https://github.com/amaroo74/s6miniproject">Repository</a>
+          </details>
+          <details>
+            <summary>Crown &amp; Shadow</summary>
+            <p>Game development · In development</p>
+            <p>
+              A fantasy chess game with two illustrated factions and animated
+              captures. The React and TypeScript interface uses chess.js to
+              enforce legal moves. A minimax worker calculates computer moves
+              while a canvas animation engine stages encounters between the
+              pieces.
+            </p>
+            <a href="https://github.com/amaroo74/crown_chess">Repository</a>
+          </details>
+          <details>
+            <summary>Udaya Library</summary>
+            <p>Library software</p>
+            <p>
+              A bilingual catalogue for the physical book collection at Udaya
+              Vayanasala. A React and TypeScript interface connects to FastAPI
+              and SQLite. Librarians register each copy separately, search in
+              Malayalam or English, and review suggested metadata before saving.
+              The first phase supports editing and soft deletion.
+            </p>
+            <a href="https://github.com/amaroo74/UdyaLibrary">Repository</a>
+          </details>
+          <details>
+            <summary>AMD person detector</summary>
+            <p>Computer vision · In development</p>
+            <p>
+              An ongoing person-detection project for AMD graphics hardware. I
+              trained a PyTorch detector from scratch on an AMD GPU using
+              DirectML. Indoor webcam tests revealed a clear limitation with
+              distant people. The detector is the first step in a planned
+              navigation aid.
+            </p>
+            <a
+              href="https://github.com/amaroo74/custom_build_person_detector_ai_for_amdgraphicscard"
+              >Repository</a
+            >
+          </details>
+          <details>
+            <summary>Sensor interface PCB</summary>
+            <p>Electronics design</p>
+            <p>
+              A regulated supply and sensor interface for an Arduino Mega. I
+              designed the schematic and PCB layout using KiCad and EasyEDA,
+              added digital GPIO connections for sensors, tested the regulated
+              output and partially assembled the board.
+            </p>
+          </details>
+</noscript
+        >
+      </section>
+      <section id="about" class="profile">
+        <p class="eyebrow">About me</p>
+        <h2>From schematic<br />to software<span>.</span></h2>
+        <div class="bio">
+          <p>
+            I'm Amarnad, an electronics and communication engineering student at
+            Government Engineering College Idukki. I like working on the point
+            where a line of code changes what a physical device does.
+          </p>
+          <p>
+            On our tunnel rover, that meant getting a camera, two
+            microcontrollers and motor drivers to work together. My next area of
+            study is digital logic, from writing Verilog to understanding how
+            designs run on an FPGA.
+          </p>
+        </div>
+      </section>
+      <section id="skills" class="profile">
+        <p class="eyebrow">Technical skills</p>
+        <h2>Inside my toolkit<span>.</span></h2>
+        <div class="skill-list">
+          <details open>
+            <summary>Embedded systems</summary>
+            <p>
+              C · C++ · ESP32-CAM · Arduino Mega · GPIO · PWM · UART · Sensor
+              integration
+            </p>
+          </details>
+          <details>
+            <summary>Digital &amp; RTL design</summary>
+            <p>
+              Digital logic design. Currently learning SystemVerilog, Verilog,
+              FPGA concepts and Icarus Verilog.
+            </p>
+          </details>
+          <details>
+            <summary>PCB design</summary>
+            <p>
+              KiCad · EasyEDA · Schematic capture · PCB layout and testing ·
+              Power supply design
+            </p>
+          </details>
+          <details>
+            <summary>Vision &amp; software</summary>
+            <p>
+              Python · OpenCV · MediaPipe · PyTorch · TensorFlow · Git · Linux
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="journey" class="profile journey">
+        <p class="eyebrow">Education &amp; experience</p>
+        <h2>Engineering in practice<span>.</span></h2>
+        <dl>
+          <dt>2027 · Expected</dt>
+          <dd>
+            <b>B.Tech, Electronics and Communication Engineering</b>
+            <p>
+              Government Engineering College Idukki, Kerala. Seventh semester.
+            </p>
+          </dd>
+          <dt>2025</dt>
+          <dd>
+            <b>IoT &amp; Robotics Workshop</b>
+            <p>
+              Participated in practical learning around connected devices and
+              robotics.
+            </p>
+          </dd>
+          <dt>October 2024</dt>
+          <dd>
+            <b>NASA Space Apps &amp; IEEE Xtreme 18.0</b>
+            <p>
+              Participated in the Space Apps Challenge and competed with Team
+              Alpha at IEEE Xtreme.
+            </p>
+          </dd>
+          <dt>Student leadership</dt>
+          <dd>
+            <b>IEEE Robotics and Automation Society</b>
+            <p>
+              As joint secretary, I supported technical activities and student
+              coordination. At Captains Club, I led a three-member group.
+            </p>
+          </dd>
+          <dt>Part-time · One year</dt>
+          <dd>
+            <b>Delivery associate, Zomato &amp; Swiggy</b>
+            <p>
+              I managed delivery schedules alongside my engineering coursework.
+            </p>
+          </dd>
+        </dl>
+      </section>
+      <section class="profile journal" id="journal">
+        <div>
+          <p class="eyebrow">Developer’s journal</p>
+          <h2>A note to my<br />future self<span>.</span></h2>
+          <button class="journal-control" hidden>Pause journal</button>
+        </div>
+        <div class="letter">
+          <small>From the workbench</small>
+          <p id="note">
+            Keep asking what the signal is doing. A small measurement can answer
+            a big question.
+          </p>
+          <i>Amarnad</i><b class="seal" aria-hidden="true">AM</b>
+        </div>
+      </section>
+      <section id="contact" class="profile contact">
+        <p class="eyebrow">Contact</p>
+        <h2>Get in touch<span>.</span></h2>
+        <p>
+          For engineering opportunities, project questions or collaborations,
+          email me.
+        </p>
+        <a class="email" href="mailto:amarnadmuttil@gmail.com"
+          >amarnadmuttil@gmail.com</a
+        >
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/amarnad-m-s">LinkedIn</a
+          ><a href="https://github.com/amaroo74">GitHub</a
+          ><a download href="resume.pdf">Download résumé</a>
+        </div>
+      </section>
+    </main>
+    <footer class="foot">
+      <a class="brand" href="#home"
+        ><strong>AM<span>.</span></strong> Amarnad M S</a
+      ><a href="#home">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
+

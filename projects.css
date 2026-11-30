@@ -1,0 +1,215 @@
+#projects {
+  padding: clamp(3rem, 7vw, 7rem) max(5vw, calc((100vw - 1400px) / 2));
+  background: #f6f4f0;
+  color: #171412;
+}
+.pj-head h2 {
+  font:
+    900 clamp(3rem, 7vw, 7rem)/0.92 Inter,
+    Arial,
+    sans-serif;
+  letter-spacing: -0.075em;
+  margin: 0.2em 0 0.5em;
+}
+.pj-head h2 span {
+  color: #d73e20;
+}
+.pj-label,
+.pj-controls span,
+.pj-index summary small,
+.pj-cover small {
+  font:
+    500 0.8rem/1.5 "IBM Plex Mono",
+    Consolas,
+    monospace;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+.pj-exhibit {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #e9e5df;
+  border-top: 1px solid #afa99e;
+  border-bottom: 1px solid #afa99e;
+}
+.pj-stage {
+  min-height: 350px;
+  display: grid;
+  place-items: center;
+  perspective: 900px;
+  background: radial-gradient(ellipse at 50% 80%, #d2cdc4, transparent 58%);
+  overflow: hidden;
+}
+.pj-book {
+  appearance: none;
+  width: 180px;
+  height: 246px;
+  padding: 0;
+  background: repeating-linear-gradient(0deg, #e8dfc9 0 2px, #bdb39f 3px);
+  border: 2px solid #433d36;
+  border-radius: 2px 5px 5px 2px;
+  cursor: pointer;
+  transform: rotateX(9deg) rotateY(var(--turn, -16deg)) rotateZ(-8deg);
+  transform-style: preserve-3d;
+  box-shadow:
+    9px 7px 0 -2px #b2a897,
+    14px 13px 0 -5px #524a40,
+    16px 25px 20px #27241b44;
+  transition: transform 0.42s cubic-bezier(0.2, 0.8, 0.3, 1);
+}
+.pj-cover {
+  position: absolute;
+  inset: -2px 3px -2px -2px;
+  padding: 15px 13px 17px 21px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+  border-radius: 2px 4px 4px 2px;
+  color: #211c18;
+  background:
+    linear-gradient(90deg, #0005, transparent 4%, #0002 7%, transparent 9%),
+    var(--jacket);
+  transform-origin: left;
+  transition:
+    transform 0.5s,
+    background-color 0.4s;
+  box-shadow: 1px 3px 3px #0004;
+}
+.pj-book:hover .pj-cover,
+.pj-book:focus-visible .pj-cover {
+  transform: rotateY(-25deg);
+}
+.pj-cover small {
+  font-size: 0.67rem;
+}
+.pj-cover i {
+  border-block: 2px solid currentColor;
+  font:
+    800 2.8rem/1.4 Georgia,
+    serif;
+  letter-spacing: -0.06em;
+}
+.pj-cover strong {
+  font:
+    900 1.7rem/0.95 Arial,
+    sans-serif;
+  letter-spacing: -0.06em;
+}
+.pj-description {
+  align-self: center;
+  padding: 2rem clamp(1.3rem, 4vw, 4rem);
+}
+.pj-description h3 {
+  font:
+    700 clamp(2rem, 4vw, 4rem)/1 Arial,
+    sans-serif;
+  letter-spacing: -0.065em;
+  margin: 0.4em 0;
+}
+.pj-note,
+.pj-index details p {
+  max-width: 62ch;
+  line-height: 1.6;
+}
+.pj-controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-top: 1.4rem;
+}
+.pj-controls button,
+.pj-open {
+  color: inherit;
+  font: inherit;
+  border: 1px solid #524c43;
+  border-radius: 2rem;
+  background: transparent;
+  min-height: 44px;
+  min-width: 44px;
+  cursor: pointer;
+}
+.pj-controls button {
+  font-size: 1.5rem;
+}
+.pj-controls .pj-play,
+.pj-open {
+  font-size: 0.9rem;
+  padding: 0 1rem;
+}
+.pj-open {
+  background: #211d18;
+  color: #fff;
+}
+.pj-index {
+  margin-top: 3rem;
+}
+.pj-index > h3 {
+  font-size: 1.6rem;
+  letter-spacing: -0.04em;
+}
+.pj-index details {
+  border-top: 1px solid #bcb5ab;
+}
+.pj-index summary {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 1rem 0;
+  list-style: none;
+  font-weight: 650;
+}
+.pj-index summary::after {
+  content: "+";
+  font: 1.6rem monospace;
+}
+.pj-index details[open] summary::after {
+  content: "−";
+}
+.pj-index summary small {
+  margin-left: auto;
+  text-align: right;
+}
+.pj-index details > div {
+  padding-bottom: 1.5rem;
+}
+.pj-source {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+.pj-index summary::-webkit-details-marker {
+  display: none;
+}
+@media (max-width: 700px) {
+  .pj-exhibit {
+    grid-template-columns: 1fr;
+  }
+  .pj-stage {
+    min-height: 300px;
+  }
+  .pj-description {
+    padding-top: 0;
+  }
+  .pj-index summary {
+    flex-wrap: wrap;
+  }
+  .pj-index summary span {
+    flex: 1;
+  }
+  .pj-index summary small {
+    max-width: 32%;
+    font-size: 0.7rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pj-book,
+  .pj-cover {
+    transition: none;
+  }
+  .pj-book:hover .pj-cover,
+  .pj-book:focus-visible .pj-cover {
+    transform: none;
+  }
+}
